@@ -1,0 +1,10 @@
+bin
+debug.test
+.vscode
+.idea
+/vendor/
+/tmp/
+/.tools/
+*.tmp
+test.yaml
+coverage.txt
