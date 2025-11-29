@@ -6,9 +6,9 @@ COMPONENT_VAR=$(PACKAGE)/pkg/akv2k8s.Component
 GIT_VAR=$(PACKAGE)/pkg/akv2k8s.GitCommit
 BUILD_DATE_VAR := $(PACKAGE)/pkg/akv2k8s.BuildDate
 
-WEBHOOK_BINARY_NAME=laynd-webhook
-CONTROLLER_BINARY_NAME=laynd-controller
-KEYVAULT_ENV_BINARY_NAME=laynd-env
+WEBHOOK_BINARY_NAME=leynd-webhook
+CONTROLLER_BINARY_NAME=leynd-controller
+KEYVAULT_ENV_BINARY_NAME=leynd-env
 
 DOCKER_INTERNAL_REG:=akv2k8s.azurecr.io
 DOCKER_INTERNAL_URL:=akv2k8s.azurecr.io
@@ -179,35 +179,54 @@ bin/%:
 
 .PHONY: clean
 clean:
+	@echo "==> Cleaning..."
 	rm -rf bin/$(PROJECT_NAME)
+	@echo ""
 
 .PHONY: clean-webhook
 clean-webhook:
+	@echo "==> Cleaning Webhook..."
 	rm -rf bin/$(PROJECT_NAME)/$(WEBHOOK_BINARY_NAME)
+	@echo ""
 
 .PHONY: clean-controller
 clean-controller:
+	@echo "==> Cleaning Controller..."
 	rm -rf bin/$(PROJECT_NAME)/$(CONTROLLER_BINARY_NAME)
+	@echo ""
 
 .PHONY: clean-vaultenv
 clean-vaultenv:
+	@echo "==> Cleaning Vaultenv..."
 	rm -rf bin/$(PROJECT_NAME)/$(KEYVAULT_ENV_BINARY_NAME)
+	@echo ""
 
 # build: build-controller build-webhook build-vaultenv
 .PHONY: build
 build: clean build-webhook build-controller build-vaultenv
+	@echo "==> Finished Build"
+	@echo ""
 
 .PHONY: build-webhook
 build-webhook: clean-webhook
+	@echo "==> Building Webhook"
 	CGO_ENABLED=0 COMPONENT=webhook PKG_NAME=$(PACKAGE)/cmd/$(WEBHOOK_BINARY_NAME) $(MAKE) bin/$(PROJECT_NAME)/$(WEBHOOK_BINARY_NAME)
+	@echo "==> Done Building Webhook"
+	@echo ""
 
 .PHONY: build-controller
 build-controller: clean-controller
+	@echo "==> Building Controller"
 	CGO_ENABLED=0 COMPONENT=controller PKG_NAME=$(PACKAGE)/cmd/$(CONTROLLER_BINARY_NAME) $(MAKE) bin/$(PROJECT_NAME)/$(CONTROLLER_BINARY_NAME)
+	@echo "==> Done Building Controller"
+	@echo ""
 
 .PHONY: build-vaultenv
 build-vaultenv: clean-vaultenv
+	@echo "==> Building Vault Env"
 	CGO_ENABLED=0 COMPONENT=vaultenv PKG_NAME=$(PACKAGE)/cmd/$(KEYVAULT_ENV_BINARY_NAME) $(MAKE) bin/$(PROJECT_NAME)/$(KEYVAULT_ENV_BINARY_NAME)
+	@echo "==> Done Building Vault Env"
+	@echo ""
 
 .PHONY: images
 images: image-webhook image-controller image-vaultenv
