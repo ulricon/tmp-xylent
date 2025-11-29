@@ -23,8 +23,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/akv2k8s/transformers"
-	akv "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/k8s/apis/azurekeyvault/v2beta1"
+	"github.com/ulricon/leynd/pkg/akv2k8s/transformers"
+	akv "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v2beta1"
 
 	corev1 "k8s.io/api/core/v1"
 	"k8s.io/apimachinery/pkg/api/errors"

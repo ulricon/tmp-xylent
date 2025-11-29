@@ -22,7 +22,7 @@ import (
 	"strings"
 	"testing"
 
-	akv2k8sTesting "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/akv2k8s/testing"
+	akv2k8sTesting "github.com/ulricon/leynd/pkg/akv2k8s/testing"
 )
 
 // func TestAuthDefault(t *testing.T) {

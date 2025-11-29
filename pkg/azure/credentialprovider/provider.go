@@ -34,7 +34,7 @@ import (
 	"github.com/Azure/go-autorest/autorest"
 	"github.com/Azure/go-autorest/autorest/adal"
 	"github.com/Azure/go-autorest/autorest/azure"
-	myazure "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/azure"
+	myazure "github.com/ulricon/leynd/pkg/azure"
 
 	aadProvider "github.com/Azure/aad-pod-identity/pkg/cloudprovider"
 	azureAuth "github.com/Azure/go-autorest/autorest/azure/auth"

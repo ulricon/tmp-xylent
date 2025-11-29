@@ -49,14 +49,14 @@ import (
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 
 	azlog "github.com/Azure/azure-sdk-for-go/sdk/azcore/log"
-	"github.com/SparebankenVest/azure-key-vault-to-kubernetes/cmd/azure-keyvault-controller/controller"
-	"github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/akv2k8s"
-	"github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/azure"
-	"github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/azure/credentialprovider"
-	vault "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/azure/keyvault/client"
-	clientset "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/k8s/client/clientset/versioned"
-	informers "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/k8s/client/informers/externalversions"
-	"github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/k8s/signals"
+	"github.com/ulricon/leynd/cmd/leynd-controller/controller"
+	"github.com/ulricon/leynd/pkg/akv2k8s"
+	"github.com/ulricon/leynd/pkg/azure"
+	"github.com/ulricon/leynd/pkg/azure/credentialprovider"
+	vault "github.com/ulricon/leynd/pkg/azure/keyvault/client"
+	clientset "github.com/ulricon/leynd/pkg/k8s/client/clientset/versioned"
+	informers "github.com/ulricon/leynd/pkg/k8s/client/informers/externalversions"
+	"github.com/ulricon/leynd/pkg/k8s/signals"
 )
 
 const controllerAgentName = "azurekeyvaultcontroller"

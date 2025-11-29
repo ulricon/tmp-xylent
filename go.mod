@@ -1,6 +1,8 @@
 module github.com/ulricon/leynd
 
-go 1.22
+go 1.23.0
+
+toolchain go1.23.12
 
 require (
 	github.com/Azure/aad-pod-identity v1.8.17

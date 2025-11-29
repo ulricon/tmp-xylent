@@ -32,8 +32,8 @@ import (
 	"path"
 	"time"
 
-	"github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/azure"
-	"github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/azure/credentialprovider"
+	"github.com/ulricon/leynd/pkg/azure"
+	"github.com/ulricon/leynd/pkg/azure/credentialprovider"
 	"k8s.io/klog/v2"
 )
 

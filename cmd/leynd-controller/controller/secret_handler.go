@@ -22,9 +22,9 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/akv2k8s/transformers"
-	vault "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/azure/keyvault/client"
-	akv "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/k8s/apis/azurekeyvault/v2beta1"
+	"github.com/ulricon/leynd/pkg/akv2k8s/transformers"
+	vault "github.com/ulricon/leynd/pkg/azure/keyvault/client"
+	akv "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v2beta1"
 	yaml "gopkg.in/yaml.v2"
 	corev1 "k8s.io/api/core/v1"
 	"k8s.io/klog/v2"

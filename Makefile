@@ -1,5 +1,5 @@
 ORG_PATH=github.com/ulricon
-PROJECT_NAME := laynd
+PROJECT_NAME := leynd
 PACKAGE=$(ORG_PATH)/$(PROJECT_NAME)
 
 COMPONENT_VAR=$(PACKAGE)/pkg/akv2k8s.Component

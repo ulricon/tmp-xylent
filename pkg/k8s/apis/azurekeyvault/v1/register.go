@@ -17,7 +17,7 @@ limitations under the License.
 package v1
 
 import (
-	"github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/k8s/apis/azurekeyvault"
+	"github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"k8s.io/apimachinery/pkg/runtime"
 	"k8s.io/apimachinery/pkg/runtime/schema"

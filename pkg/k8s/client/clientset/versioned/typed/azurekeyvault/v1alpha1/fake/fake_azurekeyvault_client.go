@@ -22,7 +22,7 @@ limitations under the License.
 package fake
 
 import (
-	v1alpha1 "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/k8s/client/clientset/versioned/typed/azurekeyvault/v1alpha1"
+	v1alpha1 "github.com/ulricon/leynd/pkg/k8s/client/clientset/versioned/typed/azurekeyvault/v1alpha1"
 	rest "k8s.io/client-go/rest"
 	testing "k8s.io/client-go/testing"
 )

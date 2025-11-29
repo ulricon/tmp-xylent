@@ -24,10 +24,10 @@ package externalversions
 import (
 	"fmt"
 
-	v1 "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/k8s/apis/azurekeyvault/v1"
-	v1alpha1 "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/k8s/apis/azurekeyvault/v1alpha1"
-	v2alpha1 "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/k8s/apis/azurekeyvault/v2alpha1"
-	v2beta1 "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/k8s/apis/azurekeyvault/v2beta1"
+	v1 "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v1"
+	v1alpha1 "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v1alpha1"
+	v2alpha1 "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v2alpha1"
+	v2beta1 "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v2beta1"
 	schema "k8s.io/apimachinery/pkg/runtime/schema"
 	cache "k8s.io/client-go/tools/cache"
 )

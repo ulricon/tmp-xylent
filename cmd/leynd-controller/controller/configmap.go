@@ -27,7 +27,7 @@ import (
 	"fmt"
 	"sort"
 
-	akv "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/k8s/apis/azurekeyvault/v2beta1"
+	akv "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v2beta1"
 	"k8s.io/klog/v2"
 
 	corev1 "k8s.io/api/core/v1"

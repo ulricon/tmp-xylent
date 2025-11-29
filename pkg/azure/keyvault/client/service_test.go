@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	akv2k8sTesting "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/akv2k8s/testing"
-	auth "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/azure/credentialprovider"
-	akv "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/k8s/apis/azurekeyvault/v2beta1"
+	akv2k8sTesting "github.com/ulricon/leynd/pkg/akv2k8s/testing"
+	auth "github.com/ulricon/leynd/pkg/azure/credentialprovider"
+	akv "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v2beta1"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 )
 

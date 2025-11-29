@@ -26,9 +26,9 @@ import (
 	sync "sync"
 	time "time"
 
-	versioned "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/k8s/client/clientset/versioned"
-	azurekeyvault "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/k8s/client/informers/externalversions/azurekeyvault"
-	internalinterfaces "github.com/SparebankenVest/azure-key-vault-to-kubernetes/pkg/k8s/client/informers/externalversions/internalinterfaces"
+	versioned "github.com/ulricon/leynd/pkg/k8s/client/clientset/versioned"
+	azurekeyvault "github.com/ulricon/leynd/pkg/k8s/client/informers/externalversions/azurekeyvault"
+	internalinterfaces "github.com/ulricon/leynd/pkg/k8s/client/informers/externalversions/internalinterfaces"
 	v1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	runtime "k8s.io/apimachinery/pkg/runtime"
 	schema "k8s.io/apimachinery/pkg/runtime/schema"
