@@ -54,6 +54,7 @@ require (
 	github.com/sourcegraph/conc v0.3.0 // indirect
 	github.com/vbatts/tar-split v0.11.5 // indirect
 	golang.org/x/exp v0.0.0-20231110203233-9a3e6036ecaa // indirect
+	k8s.io/apiextensions-apiserver v0.28.3 // indirect
 )
 
 require (

@@ -45,6 +45,7 @@ import (
 	logConfig "k8s.io/component-base/logs/api/v1"
 	jsonlogs "k8s.io/component-base/logs/json"
 	"k8s.io/klog/v2"
+	ctrl "sigs.k8s.io/controller-runtime"
 
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 
@@ -56,7 +57,6 @@ import (
 	vault "github.com/ulricon/leynd/pkg/azure/keyvault/client"
 	clientset "github.com/ulricon/leynd/pkg/k8s/client/clientset/versioned"
 	informers "github.com/ulricon/leynd/pkg/k8s/client/informers/externalversions"
-	"github.com/ulricon/leynd/pkg/k8s/signals"
 )
 
 const controllerAgentName = "azurekeyvaultcontroller"
@@ -119,7 +119,7 @@ func main() {
 	createHttpServer()
 
 	// set up signals so we handle the first shutdown signal gracefully
-	stopCh := signals.SetupSignalHandler()
+	stopCh := ctrl.SetupSignalHandler()
 
 	cfg, err := clientcmd.BuildConfigFromFlags(masterURL, kubeconfig)
 	if err != nil {
