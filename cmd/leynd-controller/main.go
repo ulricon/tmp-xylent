@@ -119,7 +119,7 @@ func main() {
 	createHttpServer()
 
 	// set up signals so we handle the first shutdown signal gracefully
-	stopCh := ctrl.SetupSignalHandler()
+	stopCtx := ctrl.SetupSignalHandler()
 
 	cfg, err := clientcmd.BuildConfigFromFlags(masterURL, kubeconfig)
 	if err != nil {
@@ -223,7 +223,7 @@ func main() {
 		vaultService,
 		options)
 
-	controller.Run(stopCh)
+	controller.Run(stopCtx.Done())
 }
 
 func createHttpServer() {
