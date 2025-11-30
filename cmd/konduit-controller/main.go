@@ -50,13 +50,13 @@ import (
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 
 	azlog "github.com/Azure/azure-sdk-for-go/sdk/azcore/log"
-	"github.com/ulricon/leynd/cmd/leynd-controller/controller"
-	"github.com/ulricon/leynd/pkg/akv2k8s"
-	"github.com/ulricon/leynd/pkg/azure"
-	"github.com/ulricon/leynd/pkg/azure/credentialprovider"
-	vault "github.com/ulricon/leynd/pkg/azure/keyvault/client"
-	clientset "github.com/ulricon/leynd/pkg/k8s/client/clientset/versioned"
-	informers "github.com/ulricon/leynd/pkg/k8s/client/informers/externalversions"
+	"github.com/ulricon/konduit/cmd/konduit-controller/controller"
+	"github.com/ulricon/konduit/pkg/akv2k8s"
+	"github.com/ulricon/konduit/pkg/azure"
+	"github.com/ulricon/konduit/pkg/azure/credentialprovider"
+	vault "github.com/ulricon/konduit/pkg/azure/keyvault/client"
+	clientset "github.com/ulricon/konduit/pkg/k8s/client/clientset/versioned"
+	informers "github.com/ulricon/konduit/pkg/k8s/client/informers/externalversions"
 )
 
 const controllerAgentName = "azurekeyvaultcontroller"

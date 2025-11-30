@@ -17,8 +17,8 @@ limitations under the License.
 package fake
 
 import (
-	vault "github.com/ulricon/leynd/pkg/azure/keyvault/client"
-	akv "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v2beta1"
+	vault "github.com/ulricon/konduit/pkg/azure/keyvault/client"
+	akv "github.com/ulricon/konduit/pkg/k8s/apis/azurekeyvault/v2beta1"
 )
 
 // AkvsService is a fake service used for testing

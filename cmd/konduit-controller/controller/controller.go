@@ -38,11 +38,11 @@ import (
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/prometheus/client_golang/prometheus/promauto"
 
-	vault "github.com/ulricon/leynd/pkg/azure/keyvault/client"
-	akvcs "github.com/ulricon/leynd/pkg/k8s/client/clientset/versioned"
-	keyvaultScheme "github.com/ulricon/leynd/pkg/k8s/client/clientset/versioned/scheme"
-	akvInformers "github.com/ulricon/leynd/pkg/k8s/client/informers/externalversions"
-	listers "github.com/ulricon/leynd/pkg/k8s/client/listers/azurekeyvault/v2beta1"
+	vault "github.com/ulricon/konduit/pkg/azure/keyvault/client"
+	akvcs "github.com/ulricon/konduit/pkg/k8s/client/clientset/versioned"
+	keyvaultScheme "github.com/ulricon/konduit/pkg/k8s/client/clientset/versioned/scheme"
+	akvInformers "github.com/ulricon/konduit/pkg/k8s/client/informers/externalversions"
+	listers "github.com/ulricon/konduit/pkg/k8s/client/listers/azurekeyvault/v2beta1"
 )
 
 const (

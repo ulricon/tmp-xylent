@@ -30,8 +30,8 @@ import (
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 
 	"github.com/spf13/viper"
-	"github.com/ulricon/leynd/cmd/leynd-webhook/auth"
-	"github.com/ulricon/leynd/pkg/docker/registry"
+	"github.com/ulricon/konduit/cmd/konduit-webhook/auth"
+	"github.com/ulricon/konduit/pkg/docker/registry"
 	corev1 "k8s.io/api/core/v1"
 	"k8s.io/apimachinery/pkg/types"
 	"k8s.io/client-go/kubernetes"

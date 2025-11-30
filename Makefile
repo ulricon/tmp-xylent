@@ -1,14 +1,14 @@
 ORG_PATH=github.com/ulricon
-PROJECT_NAME := leynd
+PROJECT_NAME := konduit
 PACKAGE=$(ORG_PATH)/$(PROJECT_NAME)
 
 COMPONENT_VAR=$(PACKAGE)/pkg/akv2k8s.Component
 GIT_VAR=$(PACKAGE)/pkg/akv2k8s.GitCommit
 BUILD_DATE_VAR := $(PACKAGE)/pkg/akv2k8s.BuildDate
 
-WEBHOOK_BINARY_NAME=leynd-webhook
-CONTROLLER_BINARY_NAME=leynd-controller
-KEYVAULT_ENV_BINARY_NAME=leynd-env
+WEBHOOK_BINARY_NAME=konduit-webhook
+CONTROLLER_BINARY_NAME=konduit-controller
+KEYVAULT_ENV_BINARY_NAME=konduit-env
 
 DOCKER_INTERNAL_REG:=akv2k8s.azurecr.io
 DOCKER_INTERNAL_URL:=akv2k8s.azurecr.io

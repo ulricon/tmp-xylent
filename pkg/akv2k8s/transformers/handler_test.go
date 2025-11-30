@@ -19,7 +19,7 @@ package transformers
 import (
 	"testing"
 
-	akvsv1 "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v2beta1"
+	akvsv1 "github.com/ulricon/konduit/pkg/k8s/apis/azurekeyvault/v2beta1"
 )
 
 const (

@@ -25,8 +25,8 @@ import (
 	"github.com/Azure/azure-sdk-for-go/sdk/keyvault/azcertificates"
 	"github.com/Azure/azure-sdk-for-go/sdk/keyvault/azkeys"
 	"github.com/Azure/azure-sdk-for-go/sdk/keyvault/azsecrets"
-	"github.com/ulricon/leynd/pkg/azure"
-	akvs "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v2beta1"
+	"github.com/ulricon/konduit/pkg/azure"
+	akvs "github.com/ulricon/konduit/pkg/k8s/apis/azurekeyvault/v2beta1"
 )
 
 const (

@@ -22,10 +22,10 @@ limitations under the License.
 package fake
 
 import (
-	azurekeyvaultv1 "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v1"
-	azurekeyvaultv1alpha1 "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v1alpha1"
-	azurekeyvaultv2alpha1 "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v2alpha1"
-	azurekeyvaultv2beta1 "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v2beta1"
+	azurekeyvaultv1 "github.com/ulricon/konduit/pkg/k8s/apis/azurekeyvault/v1"
+	azurekeyvaultv1alpha1 "github.com/ulricon/konduit/pkg/k8s/apis/azurekeyvault/v1alpha1"
+	azurekeyvaultv2alpha1 "github.com/ulricon/konduit/pkg/k8s/apis/azurekeyvault/v2alpha1"
+	azurekeyvaultv2beta1 "github.com/ulricon/konduit/pkg/k8s/apis/azurekeyvault/v2beta1"
 	v1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	runtime "k8s.io/apimachinery/pkg/runtime"
 	schema "k8s.io/apimachinery/pkg/runtime/schema"

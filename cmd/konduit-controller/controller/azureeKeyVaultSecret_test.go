@@ -19,8 +19,8 @@ package controller
 import (
 	"testing"
 
-	fakeVault "github.com/ulricon/leynd/pkg/azure/keyvault/client/fake"
-	akv "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v2beta1"
+	fakeVault "github.com/ulricon/konduit/pkg/azure/keyvault/client/fake"
+	akv "github.com/ulricon/konduit/pkg/k8s/apis/azurekeyvault/v2beta1"
 	corev1 "k8s.io/api/core/v1"
 )
 

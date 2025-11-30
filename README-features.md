@@ -1,7 +1,7 @@
-# Leynd – Minimum Kubernetes 1.28 Support  
+# Konduit – Minimum Kubernetes 1.28 Support  
 _Overordnet teknisk sjekkliste_
 
-Dette dokumentet oppsummerer hvilke områder som må adresseres for at **Leynd** skal støtte **Kubernetes 1.28+** på en moderne, sikker og bærekraftig måte.
+Dette dokumentet oppsummerer hvilke områder som må adresseres for at **Konduit** skal støtte **Kubernetes 1.28+** på en moderne, sikker og bærekraftig måte.
 
 ---
 
@@ -48,14 +48,14 @@ Dette dokumentet oppsummerer hvilke områder som må adresseres for at **Leynd**
 7. **Azure-integrasjon**  
    - Bruk **Azure Workload Identity** (ikke aad-pod-identity)  
    - Modell: Pod → SA → OIDC token → Entra → Key Vault  
-   - Minimal RBAC for Leynd-controlleren  
+   - Minimal RBAC for Konduit-controlleren  
 
 ---
 
-## 4. Leynd-kontrolleren
+## 4. Konduit-kontrolleren
 
 8. **Kjernefunksjonen**  
-   - CRD-drevet modell, f.eks. `LeyndSecret`  
+   - CRD-drevet modell, f.eks. `KonduitSecret`  
    - Controller:  
      - Leser CRD  
      - Henter verdier fra Key Vault  
@@ -63,7 +63,7 @@ Dette dokumentet oppsummerer hvilke områder som må adresseres for at **Leynd**
 
 9. **Reconcile-logikk**  
    - Reconcile ved endringer i:  
-     - `LeyndSecret`  
+     - `KonduitSecret`  
      - Relaterte `Secret`-objekter  
    - Leader election via `coordination.k8s.io/v1` `Lease`  
 
@@ -85,8 +85,8 @@ Dette dokumentet oppsummerer hvilke områder som må adresseres for at **Leynd**
     - Steg-for-steg for 1.28 cluster (Kind eller AKS):  
       1. Opprett federated credential  
       2. Opprett Key Vault + secret  
-      3. Installer Leynd  
-      4. Lag `LeyndSecret`  
+      3. Installer Konduit  
+      4. Lag `KonduitSecret`  
       5. Kjør en demo-app  
 
 ---
@@ -111,8 +111,8 @@ Dette dokumentet oppsummerer hvilke områder som må adresseres for at **Leynd**
 
 16. **Automatiserte cluster-tester (Kind)**  
     - Installer CRD  
-    - Deploy Leynd  
-    - Opprett mange `LeyndSecret` og verifiser synkronisering  
+    - Deploy Konduit  
+    - Opprett mange `KonduitSecret` og verifiser synkronisering  
 
 17. **Kompatibilitetstester fremover**  
     - Jevnlige testløp mot 1.29/1.30  

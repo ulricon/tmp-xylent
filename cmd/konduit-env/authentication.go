@@ -32,8 +32,8 @@ import (
 	"path"
 	"time"
 
-	"github.com/ulricon/leynd/pkg/azure"
-	"github.com/ulricon/leynd/pkg/azure/credentialprovider"
+	"github.com/ulricon/konduit/pkg/azure"
+	"github.com/ulricon/konduit/pkg/azure/credentialprovider"
 	"k8s.io/klog/v2"
 )
 

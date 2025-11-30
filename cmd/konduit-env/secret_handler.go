@@ -21,9 +21,9 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/ulricon/leynd/pkg/akv2k8s/transformers"
-	vault "github.com/ulricon/leynd/pkg/azure/keyvault/client"
-	akv "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v2beta1"
+	"github.com/ulricon/konduit/pkg/akv2k8s/transformers"
+	vault "github.com/ulricon/konduit/pkg/azure/keyvault/client"
+	akv "github.com/ulricon/konduit/pkg/k8s/apis/azurekeyvault/v2beta1"
 
 	yaml "gopkg.in/yaml.v2"
 	corev1 "k8s.io/api/core/v1"

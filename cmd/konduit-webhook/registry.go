@@ -20,7 +20,7 @@ package main
 import (
 	"context"
 
-	"github.com/ulricon/leynd/pkg/docker/registry"
+	"github.com/ulricon/konduit/pkg/docker/registry"
 	corev1 "k8s.io/api/core/v1"
 	"k8s.io/client-go/kubernetes"
 	"k8s.io/klog/v2"

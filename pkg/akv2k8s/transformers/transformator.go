@@ -19,7 +19,7 @@ package transformers
 import (
 	"fmt"
 
-	akvs "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v2beta1"
+	akvs "github.com/ulricon/konduit/pkg/k8s/apis/azurekeyvault/v2beta1"
 )
 
 // CreateTransformator creates a new Transformator ready to run transformation handlers

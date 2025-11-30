@@ -22,7 +22,7 @@ limitations under the License.
 package v2beta1
 
 import (
-	v2beta1 "github.com/ulricon/leynd/pkg/k8s/apis/azurekeyvault/v2beta1"
+	v2beta1 "github.com/ulricon/konduit/pkg/k8s/apis/azurekeyvault/v2beta1"
 	"k8s.io/apimachinery/pkg/api/errors"
 	"k8s.io/apimachinery/pkg/labels"
 	"k8s.io/client-go/tools/cache"

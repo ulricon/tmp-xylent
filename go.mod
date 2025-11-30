@@ -1,4 +1,4 @@
-module github.com/ulricon/leynd
+module github.com/ulricon/konduit
 
 go 1.23.0
 

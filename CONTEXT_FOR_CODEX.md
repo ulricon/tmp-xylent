@@ -1,8 +1,8 @@
-# Leynd – utviklingskontekst for AI-assistent (Copilot/Codex)
+# Konduit – utviklingskontekst for AI-assistent (Copilot/Codex)
 
 ## Prosjektbeskrivelse (kort)
 
-Leynd er en ny, lettvekts etterfølger til `akv2k8s`, men **ikke** en fork.  
+Konduit er en ny, lettvekts etterfølger til `akv2k8s`, men **ikke** en fork.  
 Målet er å gjøre hemmeligheter lagret i **Azure Key Vault** tilgjengelig for applikasjoner i **Kubernetes** på en enkel, sikker og moderne måte.
 
 Designmål:
@@ -18,7 +18,7 @@ Prosjektet skal **ikke** videreføre legacy-løsninger fra akv2k8s, men bruke mo
 ## Viktige tekniske beslutninger så langt
 
 1. **Ikke fork akv2k8s**
-   - Leynd er et nytt repo, ikke et GitHub-fork.
+   - Konduit er et nytt repo, ikke et GitHub-fork.
    - Vi kan kopiere ideer/mønstre, men skriver kode og arkitektur på nytt.
    - Historikk og teknisk gjeld fra akv2k8s skal ikke videreføres.
    - Vi kan nevne i README at prosjektet er «inspirert av akv2k8s».
@@ -28,18 +28,18 @@ Prosjektet skal **ikke** videreføre legacy-løsninger fra akv2k8s, men bruke mo
    - Vi ønsker også å teste mot 1.29 og 1.30, men kommunisere 1.28+ som baseline.
 
 3. **Autentisering mot Azure**
-   - Leynd skal bruke **Azure Workload Identity** / federated credentials.
+   - Konduit skal bruke **Azure Workload Identity** / federated credentials.
    - Vi skal **ikke** bruke `aad-pod-identity`.
    - Modell:
      - Pod → ServiceAccount → OIDC token → Azure Entra ID → Key Vault.
-   - Leynd-controlleren får minimal RBAC i Kubernetes, kun det den trenger.
+   - Konduit-controlleren får minimal RBAC i Kubernetes, kun det den trenger.
 
 4. **Arkitektur – CRD-drevet modell**
-   - Vi bruker en egen CRD, foreløpig tenkt som f.eks. `LeyndSecret`.
+   - Vi bruker en egen CRD, foreløpig tenkt som f.eks. `KonduitSecret`.
    - Flyten:
-     1. Bruker definerer et `LeyndSecret`-objekt som peker til en Key Vault-secret/cert/key og beskriver hvordan den skal eksponeres i K8s.
-     2. Leynd-controlleren leser CRD-en, henter verdien fra Key Vault.
-     3. Leynd materialiserer verdien som en Kubernetes `Secret` (som så brukes av pods via env / volume / CSI osv.).
+     1. Bruker definerer et `KonduitSecret`-objekt som peker til en Key Vault-secret/cert/key og beskriver hvordan den skal eksponeres i K8s.
+     2. Konduit-controlleren leser CRD-en, henter verdien fra Key Vault.
+     3. Konduit materialiserer verdien som en Kubernetes `Secret` (som så brukes av pods via env / volume / CSI osv.).
    - Ingen sidecar-agent i applikasjonspods.
 
 5. **Teknologivalg og kodebase**
@@ -66,7 +66,7 @@ Prosjektet skal **ikke** videreføre legacy-løsninger fra akv2k8s, men bruke mo
    - Bruk **Projected Service Account Tokens** med audience og expiry der det er relevant.
 
 8. **Sikkerhet i controller-poden**
-   - Defaults for Leynd-controller:
+   - Defaults for Konduit-controller:
      - `runAsNonRoot: true`
      - `readOnlyRootFilesystem: true`
      - Ingen unødvendige Linux capabilities.
@@ -89,8 +89,8 @@ Prosjektet skal **ikke** videreføre legacy-løsninger fra akv2k8s, men bruke mo
 
 11. **Teststrategi**
     - Kind-basert integrasjonstest for K8s 1.28:
-      - Installer CRDs og Leynd.
-      - Opprett flere `LeyndSecret`-objekter.
+      - Installer CRDs og Konduit.
+      - Opprett flere `KonduitSecret`-objekter.
       - Verifiser at Secrets blir opprettet/oppdatert som forventet.
     - Egen jobb for å kjøre tester mot 1.29 og 1.30 for å fange opp kommende breaking changes.
 
