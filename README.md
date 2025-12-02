@@ -1,4 +1,9 @@
-<p align="center"><img src="artifacts/img/logo-white.svg" width="260" alt="Konduit logo" /></p>
+<p align="center">
+  <picture>
+    <source srcset="artifacts/img/logo-black.svg" media="(prefers-color-scheme: dark)">
+    <img src="artifacts/img/logo-white.svg" alt="Ulricon logo">
+  </picture>
+</p>
 <p align="center"><i>A modern, lightweight way to bring vault secrets into Kubernetes.</i></p>
 
 > Status: Early work in progress. APIs and behavior may change.
