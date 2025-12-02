@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source srcset="artifacts/img/logo-black.svg" media="(prefers-color-scheme: dark)">
-    <img src="artifacts/img/logo-white.svg" alt="Ulricon logo">
+    <source srcset="artifacts/img/logo-white.svg" media="(prefers-color-scheme: dark)">
+    <img src="artifacts/img/logo-black.svg" alt="Ulricon logo">
   </picture>
 </p>
 <p align="center"><i>A modern, lightweight way to bring vault secrets into Kubernetes.</i></p>
