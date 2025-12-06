@@ -22,7 +22,7 @@ limitations under the License.
 package v1
 
 import (
-	internalinterfaces "github.com/ulricon/konduit/pkg/k8s/client/informers/externalversions/internalinterfaces"
+	internalinterfaces "github.com/ulricon/xylent/pkg/k8s/client/informers/externalversions/internalinterfaces"
 )
 
 // Interface provides access to all the informers in this group version.

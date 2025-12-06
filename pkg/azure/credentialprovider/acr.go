@@ -22,7 +22,7 @@ import (
 
 	"github.com/Azure/azure-sdk-for-go/sdk/azcore/policy"
 	"github.com/Azure/go-autorest/autorest/azure"
-	myazure "github.com/ulricon/konduit/pkg/azure"
+	myazure "github.com/ulricon/xylent/pkg/azure"
 	k8sCredentialProvider "github.com/vdemeester/k8s-pkg-credentialprovider"
 	"k8s.io/klog/v2"
 )

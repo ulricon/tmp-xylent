@@ -20,7 +20,7 @@ package registry
 import (
 
 	// force init of azure-container-registry-config flag
-	_ "github.com/ulricon/konduit/pkg/azure/credentialprovider"
+	_ "github.com/ulricon/xylent/pkg/azure/credentialprovider"
 	_ "github.com/vdemeester/k8s-pkg-credentialprovider/azure"
 )
 

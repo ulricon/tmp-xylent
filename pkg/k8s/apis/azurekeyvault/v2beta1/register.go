@@ -17,7 +17,7 @@ limitations under the License.
 package v2beta1
 
 import (
-	"github.com/ulricon/konduit/pkg/k8s/apis/azurekeyvault"
+	"github.com/ulricon/xylent/pkg/k8s/apis/azurekeyvault"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"k8s.io/apimachinery/pkg/runtime"
 	"k8s.io/apimachinery/pkg/runtime/schema"

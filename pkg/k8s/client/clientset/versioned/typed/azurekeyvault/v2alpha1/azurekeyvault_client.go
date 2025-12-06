@@ -24,8 +24,8 @@ package v2alpha1
 import (
 	"net/http"
 
-	v2alpha1 "github.com/ulricon/konduit/pkg/k8s/apis/azurekeyvault/v2alpha1"
-	"github.com/ulricon/konduit/pkg/k8s/client/clientset/versioned/scheme"
+	v2alpha1 "github.com/ulricon/xylent/pkg/k8s/apis/azurekeyvault/v2alpha1"
+	"github.com/ulricon/xylent/pkg/k8s/client/clientset/versioned/scheme"
 	rest "k8s.io/client-go/rest"
 )
 

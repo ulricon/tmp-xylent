@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	akv2k8sTesting "github.com/ulricon/konduit/pkg/akv2k8s/testing"
-	auth "github.com/ulricon/konduit/pkg/azure/credentialprovider"
-	akv "github.com/ulricon/konduit/pkg/k8s/apis/azurekeyvault/v2beta1"
+	akv2k8sTesting "github.com/ulricon/xylent/pkg/akv2k8s/testing"
+	auth "github.com/ulricon/xylent/pkg/azure/credentialprovider"
+	akv "github.com/ulricon/xylent/pkg/k8s/apis/azurekeyvault/v2beta1"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 )
 

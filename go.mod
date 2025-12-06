@@ -1,4 +1,4 @@
-module github.com/ulricon/konduit
+module github.com/ulricon/xylent
 
 go 1.23.0
 

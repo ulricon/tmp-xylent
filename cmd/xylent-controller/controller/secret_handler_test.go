@@ -20,9 +20,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/ulricon/konduit/pkg/akv2k8s/transformers"
-	vault "github.com/ulricon/konduit/pkg/azure/keyvault/client"
-	akv "github.com/ulricon/konduit/pkg/k8s/apis/azurekeyvault/v2beta1"
+	"github.com/ulricon/xylent/pkg/akv2k8s/transformers"
+	vault "github.com/ulricon/xylent/pkg/azure/keyvault/client"
+	akv "github.com/ulricon/xylent/pkg/k8s/apis/azurekeyvault/v2beta1"
 	corev1 "k8s.io/api/core/v1"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 )

@@ -29,7 +29,7 @@ import (
 	v1 "github.com/google/go-containerregistry/pkg/v1"
 	"github.com/google/go-containerregistry/pkg/v1/remote"
 	"github.com/patrickmn/go-cache"
-	"github.com/ulricon/konduit/pkg/azure/credentialprovider"
+	"github.com/ulricon/xylent/pkg/azure/credentialprovider"
 	corev1 "k8s.io/api/core/v1"
 	"k8s.io/client-go/kubernetes"
 	"k8s.io/klog/v2"

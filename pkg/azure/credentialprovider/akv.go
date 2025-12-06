@@ -21,7 +21,7 @@ import (
 
 	"github.com/Azure/azure-sdk-for-go/sdk/azidentity"
 	"github.com/Azure/go-autorest/autorest"
-	"github.com/ulricon/konduit/pkg/azure"
+	"github.com/ulricon/xylent/pkg/azure"
 	"k8s.io/klog/v2"
 )
 

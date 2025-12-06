@@ -25,8 +25,8 @@ import (
 	"context"
 	"time"
 
-	v2alpha1 "github.com/ulricon/konduit/pkg/k8s/apis/azurekeyvault/v2alpha1"
-	scheme "github.com/ulricon/konduit/pkg/k8s/client/clientset/versioned/scheme"
+	v2alpha1 "github.com/ulricon/xylent/pkg/k8s/apis/azurekeyvault/v2alpha1"
+	scheme "github.com/ulricon/xylent/pkg/k8s/client/clientset/versioned/scheme"
 	v1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	types "k8s.io/apimachinery/pkg/types"
 	watch "k8s.io/apimachinery/pkg/watch"
