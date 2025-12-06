@@ -22,6 +22,9 @@ on:
 jobs:
   build-deploy:
     runs-on: ubuntu-22.04
+    permissions:
+      contents: read
+      packages: write
     steps:
       - name: Checkout
         uses: actions/checkout@v3
@@ -40,7 +43,7 @@ jobs:
           AKV2K8S_AZURE_SUBSCRIPTION: ${{ secrets.INT_TEST_SUBSCRIPTION }}
         with:
           build-make-action: image-vaultenv
-          docker-user: ${{ secrets.PRIVATE_REGISTRY_USERNAME }}
-          docker-passw: ${{ secrets.PRIVATE_REGISTRY_PASSWORD }}
-          docker-url: ${{ secrets.PRIVATE_REGISTRY_URL }}
-          docker-reg: ${{ secrets.PRIVATE_REGISTRY }}
+          docker-user: ${{ github.actor }}
+          docker-passw: ${{ secrets.GITHUB_TOKEN }}
+          docker-url: ghcr.io
+          docker-reg: ghcr.io/${{ github.repository_owner }}

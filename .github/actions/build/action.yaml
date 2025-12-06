@@ -12,10 +12,10 @@ inputs:
     required: true
   docker-reg:
     description: "Docker registry docker repository"
-    default: "akv2k8s.azurecr.io"
+    default: "ghcr.io/ulricon"
   docker-url:
     description: "Docker registry url docker repository"
-    default: "akv2k8s.azurecr.io"
+    default: "ghcr.io"
 
 runs:
   using: "composite"

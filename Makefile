@@ -1,29 +1,29 @@
 ORG_PATH=github.com/ulricon
-PROJECT_NAME := konduit
+PROJECT_NAME := xylent
 PACKAGE=$(ORG_PATH)/$(PROJECT_NAME)
 
-COMPONENT_VAR=$(PACKAGE)/pkg/akv2k8s.Component
-GIT_VAR=$(PACKAGE)/pkg/akv2k8s.GitCommit
-BUILD_DATE_VAR := $(PACKAGE)/pkg/akv2k8s.BuildDate
+COMPONENT_VAR=$(PACKAGE)/pkg/xylent.Component
+GIT_VAR=$(PACKAGE)/pkg/xylent.GitCommit
+BUILD_DATE_VAR := $(PACKAGE)/pkg/xylent.BuildDate
 
-WEBHOOK_BINARY_NAME=konduit-webhook
-CONTROLLER_BINARY_NAME=konduit-controller
-KEYVAULT_ENV_BINARY_NAME=konduit-env
+WEBHOOK_BINARY_NAME=xylent-webhook
+CONTROLLER_BINARY_NAME=xylent-controller
+KEYVAULT_ENV_BINARY_NAME=xylent-env
 
-DOCKER_INTERNAL_REG:=akv2k8s.azurecr.io
-DOCKER_INTERNAL_URL:=akv2k8s.azurecr.io
-DOCKER_INTERNAL_USER:=akv2k8s
-DOCKER_INTERNAL_PASSW:=
+# DOCKER_INTERNAL_REG:=akv2k8s.azurecr.io
+# DOCKER_INTERNAL_URL:=akv2k8s.azurecr.io
+# DOCKER_INTERNAL_USER:=akv2k8s
+# DOCKER_INTERNAL_PASSW:=
 DOCKER_RELEASE_REG:=spvest
 DOCKER_RELEASE_URL:=registry-1.docker.io 
 DOCKER_RELEASE_USER:=
 DOCKER_RELEASE_PASSW:=
 
-DOCKER_CONTROLLER_IMAGE=azure-keyvault-controller
-DOCKER_WEBHOOK_IMAGE=azure-keyvault-webhook
-DOCKER_AUTH_SERVICE_IMAGE=azure-keyvault-auth-service
-DOCKER_VAULTENV_IMAGE=azure-keyvault-env
-DOCKER_AKV2K8S_TEST_IMAGE=akv2k8s-env-test
+DOCKER_CONTROLLER_IMAGE=xylent-controller
+DOCKER_WEBHOOK_IMAGE=xylent-webhook
+DOCKER_AUTH_SERVICE_IMAGE=xylent-auth-service
+DOCKER_VAULTENV_IMAGE=xylent-env
+DOCKER_XYLENT_TEST_IMAGE=xylent-env-test
 
 DOCKER_INTERNAL_TAG := $(shell git rev-parse --short HEAD)
 DOCKER_RELEASE_TAG := $(shell git describe --tags)
@@ -247,7 +247,7 @@ login-to-docker:
 	@docker login $(DOCKER_INTERNAL_URL) --username $(DOCKER_INTERNAL_USER) --password $(DOCKER_INTERNAL_PASSW)
 
 setup-docker-buildx:
-	docker buildx create --name akv2k8s --use
+	docker buildx create --name xylent --use
 
 .PHONY: image-webhook
 image-webhook:
@@ -302,9 +302,9 @@ image-akv2k8s-env-test:
 	docker buildx build \
 		--progress=plain \
 		--platform linux/amd64,linux/arm64 \
-		-t $(DOCKER_INTERNAL_REG)/$(DOCKER_AKV2K8S_TEST_IMAGE) \
-		--cache-from=type=registry,ref=$(DOCKER_INTERNAL_REG)/$(DOCKER_AKV2K8S_TEST_IMAGE):cache \
-		--cache-to=type=registry,ref=$(DOCKER_INTERNAL_REG)/$(DOCKER_AKV2K8S_TEST_IMAGE):cache,mode=max \
+		-t $(DOCKER_INTERNAL_REG)/$(DOCKER_XYLENT_TEST_IMAGE) \
+		--cache-from=type=registry,ref=$(DOCKER_INTERNAL_REG)/$(DOCKER_XYLENT_TEST_IMAGE):cache \
+		--cache-to=type=registry,ref=$(DOCKER_INTERNAL_REG)/$(DOCKER_XYLENT_TEST_IMAGE):cache,mode=max \
 		--push \
 		-f images/akv2k8s-test/Dockerfile .
 
