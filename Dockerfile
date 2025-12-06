@@ -38,10 +38,10 @@ LABEL org.label-schema.vcs-ref=$VCS_REF
 LABEL org.label-schema.vcs-url=$VCS_URL
 LABEL org.label-schema.url=$VCS_URL
 LABEL org.label-schema.description="A Kubernetes Mutating Admission Webhook that adds an init container to a pod that will inject environment variables from Azure Key Vault"
-LABEL org.label-schema.vendor="Sparebanken Vest"
+LABEL org.label-schema.vendor="Ulricon"
 LABEL org.label-schema.author="Jon Arild Tørresdal"
 
-COPY --from=builder /go/src/github.com/SparebankenVest/azure-key-vault-to-kubernetes/bin/azure-key-vault-to-kubernetes/azure-keyvault-secrets-webhook /usr/local/bin/
+COPY --from=builder /go/src/github.com/ulricon/xylent/bin/xylent/xylent-webhook /usr/local/bin/
 ENV DEBUG false
 ENTRYPOINT ["/usr/local/bin/azure-keyvault-secrets-webhook"]
 
@@ -58,10 +58,10 @@ LABEL org.label-schema.vcs-ref=$VCS_REF
 LABEL org.label-schema.vcs-url=$VCS_URL
 LABEL org.label-schema.url=$VCS_URL
 LABEL org.label-schema.description="A Kubernetes Mutating Admission Webhook that adds an init container to a pod that will inject environment variables from Azure Key Vault"
-LABEL org.label-schema.vendor="Sparebanken Vest"
+LABEL org.label-schema.vendor="Ulricon"
 LABEL org.label-schema.author="Jon Arild Tørresdal"
 
-COPY --from=builder /go/src/github.com/SparebankenVest/azure-key-vault-to-kubernetes/bin/azure-key-vault-to-kubernetes/azure-keyvault-controller /usr/local/bin/
+COPY --from=builder /go/src/github.com/ulricon/xylent/bin/xylent/xylent-controller /usr/local/bin/
 ENV DEBUG false
 ENTRYPOINT ["/usr/local/bin/azure-keyvault-controller"]
 
@@ -78,9 +78,9 @@ LABEL org.label-schema.vcs-ref=$VCS_REF
 LABEL org.label-schema.vcs-url=$VCS_URL
 LABEL org.label-schema.url=$VCS_URL
 LABEL org.label-schema.description="A Kubernetes Mutating Admission Webhook that adds an init container to a pod that will inject environment variables from Azure Key Vault"
-LABEL org.label-schema.vendor="Sparebanken Vest"
+LABEL org.label-schema.vendor="Ulricon"
 LABEL org.label-schema.author="Jon Arild Tørresdal"
 
-COPY --from=builder /go/src/github.com/SparebankenVest/azure-key-vault-to-kubernetes/bin/azure-key-vault-to-kubernetes/azure-keyvault-env /usr/local/bin/
+COPY --from=builder /go/src/github.com/ulricon/xylent/bin/xylent/xylent-env /usr/local/bin/
 ENV DEBUG false
 USER 65534
